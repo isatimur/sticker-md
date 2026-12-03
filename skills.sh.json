@@ -1,0 +1,10 @@
+{
+  "$schema": "https://skills.sh/schemas/skills.sh.schema.json",
+  "groupings": [
+    {
+      "title": "Sticker",
+      "description": "Turn a short JSON file into sticker sheets ready to print and cut.",
+      "skills": ["sticker-md"]
+    }
+  ]
+}

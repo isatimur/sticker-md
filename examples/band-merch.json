@@ -1,0 +1,19 @@
+{
+  "$schema": "https://raw.githubusercontent.com/isatimur/sticker-md/main/schema/sticker-md.schema.json",
+  "title": "Velvet Static merch stickers",
+  "theme": "street",
+  "paper": "a4",
+  "lang": "en",
+  "offset": 1.8,
+  "stickers": [
+    { "shape": "diecut", "size": 86, "text": "Velvet Static\nLive and loud", "icon": "⚡", "color": "yellow" },
+    { "shape": "star", "size": 58, "text": "Turn it up", "color": "pink" },
+    { "shape": "badge", "size": 58, "text": "Free hugs\nLoud amps", "color": "green" },
+    { "shape": "pill", "size": 92, "height": 24, "text": "No encore, no peace", "icon": "🎸", "color": "red" },
+    { "shape": "rounded", "size": 66, "height": 33, "text": "Merch table\nthis way", "icon": "👉", "color": "ink" },
+    { "shape": "circle", "size": 40, "text": "VS", "color": "blue" },
+    { "shape": "circle", "size": 40, "icon": "💿", "color": "orange" },
+    { "shape": "circle", "size": 40, "icon": "🔊", "color": "purple" },
+    { "shape": "pill", "size": 52, "height": 14, "text": "Stay loud", "color": "yellow", "count": 4 }
+  ]
+}

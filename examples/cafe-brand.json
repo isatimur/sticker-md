@@ -1,0 +1,20 @@
+{
+  "$schema": "https://raw.githubusercontent.com/isatimur/sticker-md/main/schema/sticker-md.schema.json",
+  "title": "Little Lantern Café stickers",
+  "theme": "retro",
+  "paper": "a4",
+  "lang": "en",
+  "offset": 1.8,
+  "stickers": [
+    { "shape": "circle", "size": 80, "text": "Little Lantern\nCoffee and toast", "icon": "☕", "color": "orange" },
+    { "shape": "badge", "size": 60, "text": "Fresh baked", "icon": "🥐", "color": "yellow" },
+    { "shape": "star", "size": 53, "text": "Best brew", "color": "pink" },
+    { "shape": "pill", "size": 71, "height": 21, "text": "Oat milk, please", "icon": "🌾", "color": "green" },
+    { "shape": "rounded", "size": 60, "height": 39, "text": "Open late\nOn Fridays", "icon": "🌙", "color": "purple" },
+    { "shape": "diecut", "size": 51, "text": "Toast time", "icon": "🍞", "color": "red" },
+    { "shape": "pill", "size": 62, "height": 17, "text": "Bring a mug", "icon": "🫖", "color": "blue" },
+    { "shape": "circle", "size": 35, "icon": "☕", "color": "ink", "count": 3 },
+    { "shape": "circle", "size": 35, "text": "Hi!", "color": "yellow", "count": 2 },
+    { "shape": "circle", "size": 35, "icon": "🍪", "color": "orange", "count": 2 }
+  ]
+}

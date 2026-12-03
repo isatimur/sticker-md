@@ -1,0 +1,32 @@
+{
+  "$schema": "https://raw.githubusercontent.com/isatimur/sticker-md/main/schema/sticker-md.schema.json",
+  "title": "Weekly planner set",
+  "theme": "planner",
+  "paper": "a4",
+  "lang": "en",
+  "offset": 1.5,
+  "stickers": [
+    { "shape": "pill", "size": 46, "height": 13, "text": "Monday", "color": "pink" },
+    { "shape": "pill", "size": 46, "height": 13, "text": "Tuesday", "color": "orange" },
+    { "shape": "pill", "size": 46, "height": 13, "text": "Wednesday", "color": "yellow" },
+    { "shape": "pill", "size": 46, "height": 13, "text": "Thursday", "color": "green" },
+    { "shape": "pill", "size": 46, "height": 13, "text": "Friday", "color": "blue" },
+    { "shape": "pill", "size": 46, "height": 13, "text": "Saturday", "color": "purple" },
+    { "shape": "pill", "size": 46, "height": 13, "text": "Sunday", "color": "ink" },
+    { "shape": "rounded", "size": 72, "height": 30, "text": "Pay bills\nthis week", "icon": "💳", "color": "yellow" },
+    { "shape": "rounded", "size": 72, "height": 30, "text": "Meal prep\nSunday", "icon": "🍱", "color": "green" },
+    { "shape": "rounded", "size": 72, "height": 30, "text": "Appointment\nadd the time", "icon": "📅", "color": "blue" },
+    { "shape": "circle", "size": 30, "text": "Water", "icon": "💧", "color": "blue" },
+    { "shape": "circle", "size": 30, "text": "Move", "icon": "🏃", "color": "orange" },
+    { "shape": "circle", "size": 30, "text": "Read", "icon": "📖", "color": "purple" },
+    { "shape": "circle", "size": 30, "text": "Sleep", "icon": "🌙", "color": "ink" },
+    { "shape": "circle", "size": 30, "text": "Meds", "icon": "💊", "color": "pink" },
+    { "shape": "circle", "size": 30, "text": "Walk", "icon": "🌳", "color": "green" },
+    { "shape": "badge", "size": 44, "text": "Birthday", "icon": "🎂", "color": "pink" },
+    { "shape": "star", "size": 44, "text": "Payday", "icon": "💰", "color": "yellow" },
+    { "shape": "diecut", "size": 44, "text": "Trip", "icon": "✈️", "color": "blue" },
+    { "shape": "pill", "size": 38, "height": 11, "text": "Done", "icon": "✓", "color": "green", "count": 4 },
+    { "shape": "pill", "size": 38, "height": 11, "text": "Moved", "icon": "→", "color": "orange", "count": 3 },
+    { "shape": "pill", "size": 38, "height": 11, "text": "Deadline", "icon": "!", "color": "red", "count": 3 }
+  ]
+}

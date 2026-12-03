@@ -1,0 +1,264 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sticker · Turn a short JSON file into sticker sheets ready to print and cut.</title>
+<meta name="description" content="Turn a short JSON file into sticker sheets ready to print and cut. An open-source agent skill and zero-dependency Node CLI with cut lines, five themes and A4 or US Letter sheets.">
+<link rel="canonical" href="https://isatimur.github.io/sticker-md/">
+<meta name="theme-color" content="#0c5a49">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Sticker">
+<meta property="og:description" content="Turn a short JSON file into sticker sheets ready to print and cut.">
+<meta property="og:url" content="https://isatimur.github.io/sticker-md/">
+<meta property="og:image" content="https://isatimur.github.io/sticker-md/og.png">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="640">
+<meta property="og:image:alt" content="Sticker: Turn a short JSON file into sticker sheets ready to print and cut.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&amp;family=Figtree:wght@400;600;700;800&amp;family=JetBrains+Mono:wght@500;700&amp;display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top mat">
+  <div class="wrap top-row">
+    <a class="wordmark" href="./" aria-label="sticker-md home">
+      <svg viewBox="8 9 48 46" aria-hidden="true" focusable="false"><path d="M32 16L36.7 26.53L48.17 27.75L39.61 35.47L41.99 46.75L32 41L22.01 46.75L24.39 35.47L15.83 27.75L27.3 26.53Z" fill="#ffd93d" stroke="#0f1a16" stroke-width="3" stroke-linejoin="round"/></svg>
+      sticker-md
+    </a>
+    <nav aria-label="Sections">
+      <ul class="nav">
+        <li><a href="#how">How it works</a></li>
+        <li><a href="#cut">Cut lines</a></li>
+        <li><a href="#themes">Themes</a></li>
+        <li><a href="#examples">Examples</a></li>
+        <li><a href="#install">Install</a></li>
+        <li><a href="https://github.com/isatimur/sticker-md">GitHub</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero mat" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <p class="eyebrow">Open-source agent skill</p>
+        <h1 id="hero-title">Turn a short JSON file into sticker sheets ready to <em>print and cut.</em></h1>
+        <p class="lede">Tell your coding agent what stickers you need. It writes a small JSON file, checks it, and makes print-ready sheets with cut lines for your cutting machine.</p>
+        <div class="cta">
+          <a class="btn" href="#install">Install the skill</a>
+          <a class="btn btn-quiet" href="https://github.com/isatimur/sticker-md">Read the source</a>
+        </div>
+        <p class="one-liner"><code>npx skills add isatimur/sticker-md</code></p>
+      </div>
+      <div class="hero-art">
+        <a class="sheet sheet-back" href="examples/band-merch-street.html"><img src="shots/example-band-merch.jpg" width="1191" height="1685" alt="An A4 sheet of band stickers in the street theme: a yellow die-cut blob, a pink star, a green badge and loud black-outlined pills"></a>
+        <a class="sheet sheet-front" href="examples/kids-rewards-kawaii.html"><img src="shots/example-kids-rewards.jpg" width="1191" height="1685" alt="An A4 sheet of 35 pastel reward stickers in the kawaii theme: stars, badges, circles and pills with emoji"></a>
+        <p class="tag">A4 and<br>US Letter</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" aria-labelledby="what-title">
+    <div class="wrap">
+      <h2 id="what-title">What it does</h2>
+      <ul class="facts">
+        <li><b>Six shapes.</b> Circle, rounded rectangle, pill, star, badge and a die-cut blob.</li>
+        <li><b>Packed sheets.</b> Big and small stickers share one A4 or US Letter page.</li>
+        <li><b>A cut-line layer.</b> Show it, hide it, or save it as SVG for your cutter.</li>
+        <li><b>Five themes.</b> Pastel, retro, holographic, streetwear and planner.</li>
+        <li><b>Any script.</b> Emoji, Arabic, Hebrew and CJK work. All text is escaped.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="how" aria-labelledby="how-title">
+    <div class="wrap">
+      <p class="snip" aria-hidden="true">✂</p>
+      <h2 id="how-title" style="margin-top:28px">How it works</h2>
+      <ol class="steps">
+        <li>
+          <h3>Describe the set</h3>
+          <p>Say what you need: “A planner set with weekdays and habit dots.” The agent asks for what is missing and writes one JSON file.</p>
+        </li>
+        <li>
+          <h3>Pick a theme</h3>
+          <p>It checks the file, then shows your set in three themes side by side. You choose the one you like.</p>
+        </li>
+        <li>
+          <h3>Print and cut</h3>
+          <p>Open the HTML and print at 100% scale. Cut by hand, or use the cut-line file with your machine.</p>
+        </li>
+      </ol>
+      <pre class="json" aria-label="An example JSON file"><code>{
+  <span class="k">"title"</span>: <span class="s">"Little Lantern Café stickers"</span>,
+  <span class="k">"theme"</span>: <span class="s">"retro"</span>,
+  <span class="k">"paper"</span>: <span class="s">"a4"</span>,
+  <span class="k">"offset"</span>: <span class="n">1.8</span>,
+  <span class="k">"stickers"</span>: [
+    { <span class="k">"shape"</span>: <span class="s">"circle"</span>, <span class="k">"size"</span>: <span class="n">80</span>, <span class="k">"text"</span>: <span class="s">"Little Lantern\nCoffee and toast"</span>, <span class="k">"icon"</span>: <span class="s">"☕"</span>, <span class="k">"color"</span>: <span class="s">"orange"</span> },
+    { <span class="k">"shape"</span>: <span class="s">"pill"</span>, <span class="k">"size"</span>: <span class="n">62</span>, <span class="k">"height"</span>: <span class="n">17</span>, <span class="k">"text"</span>: <span class="s">"Bring a mug"</span>, <span class="k">"icon"</span>: <span class="s">"🫖"</span>, <span class="k">"color"</span>: <span class="s">"blue"</span> },
+    { <span class="k">"shape"</span>: <span class="s">"circle"</span>, <span class="k">"size"</span>: <span class="n">35</span>, <span class="k">"icon"</span>: <span class="s">"☕"</span>, <span class="k">"color"</span>: <span class="s">"ink"</span>, <span class="k">"count"</span>: <span class="n">3</span> }
+  ]
+}</code></pre>
+      <p class="json-note">Shortened from <a href="https://github.com/isatimur/sticker-md/blob/main/examples/cafe-brand.json">examples/cafe-brand.json</a>. Sizes are in millimetres. <code>count</code> prints copies.</p>
+    </div>
+  </section>
+
+  <section id="cut" class="mat" aria-labelledby="cut-title">
+    <div class="wrap cut-grid">
+      <div>
+        <h2 id="cut-title">A print layer and a cut layer</h2>
+        <p class="lede">Every sticker has a white border. The cut line runs around it at the offset you choose. Switch the layer on in the page, or save a real-size SVG for cutting software that opens SVG files.</p>
+        <pre class="cmd"><code>npx github:isatimur/sticker-md cutlines stickers.json</code></pre>
+      </div>
+      <div class="cut-pair">
+        <figure>
+          <img src="shots/example-cafe-brand.jpg" width="1191" height="1685" loading="lazy" alt="The café sticker sheet as printed: retro stickers with stripes and white borders, no cut lines">
+          <figcaption>print layer</figcaption>
+        </figure>
+        <figure>
+          <img src="shots/cutlines.jpg" width="1191" height="1685" loading="lazy" alt="The same sheet with the cut-line layer on: a thin pink line runs around every sticker">
+          <figcaption><b>cut layer on</b></figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="themes" aria-labelledby="themes-title">
+    <div class="wrap">
+      <h2 id="themes-title">Five themes, one sheet</h2>
+      <p class="section-lede">The same café set in every theme. Each has its own type pairing, border style and palette. Every image is real engine output. Open one to see the page.</p>
+      <ul class="themes">
+        <li class="theme">
+          <a class="shot" href="examples/cafe-brand-kawaii.html"><img src="shots/theme-kawaii.jpg" width="1191" height="1685" loading="lazy" alt="Kawaii theme: pastel stickers with stitched white edges, a glossy shine and round type"></a>
+          <h3><span class="id">kawaii</span><br>Kawaii pastel</h3>
+          <p>Soft pastels, stitched edge, glossy shine.</p>
+        </li>
+        <li class="theme">
+          <a class="shot" href="examples/cafe-brand-retro.html"><img src="shots/theme-retro.jpg" width="1191" height="1685" loading="lazy" alt="Retro theme: fat script type and racing stripes that follow each shape"></a>
+          <h3><span class="id">retro</span><br>Retro 70s</h3>
+          <p>Fat script, racing stripes, mustard and teal.</p>
+        </li>
+        <li class="theme">
+          <a class="shot" href="examples/cafe-brand-holo.html"><img src="shots/theme-holo.jpg" width="1191" height="1685" loading="lazy" alt="Holo theme: iridescent gradient stickers with a diagonal sheen on a dark sheet"></a>
+          <h3><span class="id">holo</span><br>Holographic gradient</h3>
+          <p>Rainbow gradient, diagonal sheen, wide type.</p>
+        </li>
+        <li class="theme">
+          <a class="shot" href="examples/cafe-brand-street.html"><img src="shots/theme-street.jpg" width="1191" height="1685" loading="lazy" alt="Street theme: loud colours, thick black outlines, hard shadows and tall capitals"></a>
+          <h3><span class="id">street</span><br>Bold streetwear</h3>
+          <p>Black outline, hard shadow, halftone dots.</p>
+        </li>
+        <li class="theme">
+          <a class="shot" href="examples/cafe-brand-planner.html"><img src="shots/theme-planner.jpg" width="1191" height="1685" loading="lazy" alt="Planner theme: muted fills, hairline ink borders, a dot grid and an italic serif"></a>
+          <h3><span class="id">planner</span><br>Planner minimal</h3>
+          <p>Muted fills, fine ink line, italic serif.</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="examples" class="band" aria-labelledby="examples-title">
+    <div class="wrap">
+      <h2 id="examples-title">Five example sets</h2>
+      <p class="section-lede">All fictional. Each one is a JSON file in the repository, ready to copy.</p>
+      <ul class="examples-grid">
+        <li class="example">
+          <a class="shot" href="examples/planner-set-planner.html"><img src="shots/example-planner-set.jpg" width="1191" height="1685" loading="lazy" alt="A planner sticker set: weekday pills, habit circles and status labels in muted colours"></a>
+          <div>
+            <h3>Weekly planner set</h3>
+            <p>Weekday pills, habit circles, status labels.</p>
+            <span class="meta">planner · A4 · 29 stickers</span>
+            <p class="links"><a href="examples/planner-set-planner.html">Open the sheet</a> <a href="https://github.com/isatimur/sticker-md/blob/main/examples/planner-set.json">JSON</a></p>
+          </div>
+        </li>
+        <li class="example">
+          <a class="shot" href="examples/cafe-brand-retro.html"><img src="shots/example-cafe-brand.jpg" width="1191" height="1685" loading="lazy" alt="Café brand stickers in the retro theme: a large orange circle logo, a croissant badge and coffee dots"></a>
+          <div>
+            <h3>Little Lantern Café</h3>
+            <p>A made-up café with a logo, badges and cup dots.</p>
+            <span class="meta">retro · A4 · 14 stickers</span>
+            <p class="links"><a href="examples/cafe-brand-retro.html">Open the sheet</a> <a href="https://github.com/isatimur/sticker-md/blob/main/examples/cafe-brand.json">JSON</a></p>
+          </div>
+        </li>
+        <li class="example">
+          <a class="shot" href="examples/conference-holo.html"><img src="shots/example-conference.jpg" width="1224" height="1584" loading="lazy" alt="Conference stickers in the holographic theme on a dark US Letter sheet"></a>
+          <div>
+            <h3>Northlight Dev Days</h3>
+            <p>A made-up conference pack on US Letter.</p>
+            <span class="meta">holo · US Letter · 15 stickers</span>
+            <p class="links"><a href="examples/conference-holo.html">Open the sheet</a> <a href="https://github.com/isatimur/sticker-md/blob/main/examples/conference.json">JSON</a></p>
+          </div>
+        </li>
+        <li class="example">
+          <a class="shot" href="examples/kids-rewards-kawaii.html"><img src="shots/example-kids-rewards.jpg" width="1191" height="1685" loading="lazy" alt="Kids reward stickers in the kawaii theme: yellow stars, badges, hearts and many small emoji circles"></a>
+          <div>
+            <h3>Reward stickers</h3>
+            <p>Stars, badges and small emoji dots for small heroes.</p>
+            <span class="meta">kawaii · A4 · 35 stickers</span>
+            <p class="links"><a href="examples/kids-rewards-kawaii.html">Open the sheet</a> <a href="https://github.com/isatimur/sticker-md/blob/main/examples/kids-rewards.json">JSON</a></p>
+          </div>
+        </li>
+        <li class="example">
+          <a class="shot" href="examples/band-merch-street.html"><img src="shots/example-band-merch.jpg" width="1191" height="1685" loading="lazy" alt="Band merch stickers in the street theme: a yellow die-cut logo, pink star and loud pills"></a>
+          <div>
+            <h3>Velvet Static</h3>
+            <p>A made-up band: die-cut logo, slogans and tour dots.</p>
+            <span class="meta">street · A4 · 12 stickers</span>
+            <p class="links"><a href="examples/band-merch-street.html">Open the sheet</a> <a href="https://github.com/isatimur/sticker-md/blob/main/examples/band-merch.json">JSON</a></p>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="install" aria-labelledby="install-title">
+    <div class="wrap">
+      <h2 id="install-title">Install</h2>
+      <div class="install">
+        <div>
+          <h3>Claude Code plugin</h3>
+          <pre><code>/plugin marketplace add isatimur/sticker-md
+/plugin install sticker-md@sticker-md</code></pre>
+        </div>
+        <div>
+          <h3>Any agent, via skills.sh</h3>
+          <pre><code>npx skills add isatimur/sticker-md</code></pre>
+        </div>
+        <div>
+          <h3>Command line</h3>
+          <pre><code>npx github:isatimur/sticker-md render stickers.json --out sheet.html</code></pre>
+        </div>
+      </div>
+      <p class="note">Node 20 or newer. Nothing else to install. Add Playwright if you want PDF export.</p>
+    </div>
+  </section>
+</main>
+
+<footer class="foot mat">
+  <div class="wrap foot-row">
+    <a class="wordmark" href="./">
+      <svg viewBox="8 9 48 46" aria-hidden="true" focusable="false"><path d="M32 16L36.7 26.53L48.17 27.75L39.61 35.47L41.99 46.75L32 41L22.01 46.75L24.39 35.47L15.83 27.75L27.3 26.53Z" fill="#ffd93d" stroke="#0f1a16" stroke-width="3" stroke-linejoin="round"/></svg>
+      sticker-md
+    </a>
+    <p>Open source under the MIT licence. <a href="https://github.com/isatimur/sticker-md">Source on GitHub</a>.</p>
+    <h2>More agent skills</h2>
+    <ul>
+      <li><a href="https://github.com/isatimur/presentation-md">presentation-md</a></li>
+      <li><a href="https://github.com/isatimur/menu-md">menu-md</a></li>
+      <li><a href="https://github.com/isatimur/invoice-md">invoice-md</a></li>
+      <li><a href="https://github.com/isatimur/certificate-md">certificate-md</a></li>
+    </ul>
+  </div>
+</footer>
+</body>
+</html>

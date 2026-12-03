@@ -1,0 +1,20 @@
+{
+  "$schema": "https://raw.githubusercontent.com/isatimur/sticker-md/main/schema/sticker-md.schema.json",
+  "title": "Northlight Dev Days sticker pack",
+  "theme": "holo",
+  "paper": "letter",
+  "lang": "en",
+  "offset": 1.6,
+  "stickers": [
+    { "shape": "badge", "size": 74, "text": "Northlight\nDev Days", "icon": "🔭", "color": "purple" },
+    { "shape": "diecut", "size": 58, "text": "Ship it", "icon": "🚀", "color": "pink" },
+    { "shape": "star", "size": 53, "text": "Hello", "icon": "👋", "color": "yellow" },
+    { "shape": "pill", "size": 74, "height": 19, "text": "Ask me about APIs", "icon": "💬", "color": "blue" },
+    { "shape": "pill", "size": 60, "height": 17, "text": "Speaker", "icon": "🎤", "color": "orange" },
+    { "shape": "pill", "size": 60, "height": 17, "text": "Volunteer", "icon": "🧡", "color": "green" },
+    { "shape": "rounded", "size": 84, "height": 31, "text": "It works on my machine", "icon": "💻", "color": "ink" },
+    { "shape": "circle", "size": 34, "icon": "☕", "color": "orange", "count": 3 },
+    { "shape": "circle", "size": 34, "icon": "✨", "color": "pink", "count": 3 },
+    { "shape": "circle", "size": 34, "icon": "🐛", "color": "green", "count": 2 }
+  ]
+}

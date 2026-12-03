@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "sticker-md",
+  "displayName": "Sticker",
+  "version": "0.1.0",
+  "description": "Turn a short JSON file into sticker sheets ready to print and cut. Print-ready sheets with cut lines and five themes. Install: /plugin marketplace add isatimur/sticker-md.",
+  "author": {
+    "name": "Timur Isachenko",
+    "url": "https://github.com/isatimur"
+  },
+  "homepage": "https://isatimur.github.io/sticker-md/",
+  "repository": "https://github.com/isatimur/sticker-md",
+  "license": "MIT",
+  "keywords": ["stickers", "print", "pdf", "cricut", "agent-skill", "claude-code", "claude-skill"]
+}

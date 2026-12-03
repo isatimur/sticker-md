@@ -1,0 +1,19 @@
+{
+  "$schema": "https://raw.githubusercontent.com/isatimur/sticker-md/main/schema/sticker-md.schema.json",
+  "title": "Reward stickers for small heroes",
+  "theme": "kawaii",
+  "paper": "a4",
+  "lang": "en",
+  "offset": 1.5,
+  "stickers": [
+    { "shape": "star", "size": 44, "text": "Great job!", "color": "yellow", "count": 3 },
+    { "shape": "badge", "size": 38, "text": "Brave", "icon": "🦁", "color": "orange", "count": 2 },
+    { "shape": "circle", "size": 34, "text": "Super reader", "icon": "📚", "color": "blue", "count": 3 },
+    { "shape": "diecut", "size": 36, "text": "Kind", "icon": "💖", "color": "pink", "count": 2 },
+    { "shape": "pill", "size": 50, "height": 14, "text": "Helpful", "icon": "🤝", "color": "green", "count": 3 },
+    { "shape": "rounded", "size": 34, "text": "Tidy room", "icon": "🧸", "color": "purple", "count": 2 },
+    { "shape": "circle", "size": 22, "icon": "🌟", "color": "yellow", "count": 8 },
+    { "shape": "circle", "size": 22, "icon": "🦄", "color": "pink", "count": 6 },
+    { "shape": "circle", "size": 22, "icon": "🐥", "color": "yellow", "count": 6 }
+  ]
+}

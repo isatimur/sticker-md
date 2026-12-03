@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>sticker-md</title>
+  <rect x="2" y="2" width="60" height="60" rx="16" fill="#0c5a49"/>
+  <path d="M32 16L36.7 26.53L48.17 27.75L39.61 35.47L41.99 46.75L32 41L22.01 46.75L24.39 35.47L15.83 27.75L27.3 26.53Z" fill="none" stroke="#ff1a8c" stroke-width="10" stroke-dasharray="3.4 2.6" stroke-linejoin="round"/>
+  <path d="M32 16L36.7 26.53L48.17 27.75L39.61 35.47L41.99 46.75L32 41L22.01 46.75L24.39 35.47L15.83 27.75L27.3 26.53Z" fill="#fff" stroke="#fff" stroke-width="7" stroke-linejoin="round"/>
+  <path d="M32 16L36.7 26.53L48.17 27.75L39.61 35.47L41.99 46.75L32 41L22.01 46.75L24.39 35.47L15.83 27.75L27.3 26.53Z" fill="#ffd93d" stroke="#ffd93d" stroke-width="2.4" stroke-linejoin="round"/>
+</svg>

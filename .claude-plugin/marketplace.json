@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace-manifest.json",
+  "name": "sticker-md",
+  "owner": {
+    "name": "Timur Isachenko",
+    "url": "https://github.com/isatimur"
+  },
+  "description": "Turn a short JSON file into sticker sheets ready to print and cut. Install via /plugin marketplace add isatimur/sticker-md or npx skills add isatimur/sticker-md.",
+  "plugins": [
+    {
+      "name": "sticker-md",
+      "source": "./",
+      "description": "sticker-md skill: an idea → JSON → validate → theme previews → print-ready sticker sheets and cut lines.",
+      "homepage": "https://isatimur.github.io/sticker-md/",
+      "license": "MIT",
+      "keywords": ["stickers", "print", "pdf", "cricut", "agent-skill"]
+    }
+  ]
+}
